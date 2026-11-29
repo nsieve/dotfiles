@@ -50,6 +50,14 @@ save() {
     [[ "$name" =~ ^[a-z0-9_-]+$ ]] || die "names are lowercase letters, digits, - and _"
     mkdir -p "$dir"
     inir look export "$dir/look.json" --name "$name" >/dev/null
+    # The export leaves out settings that sit at iNiR's default, so a look saved with
+    # them at default would never set them back. Record these ones always.
+    local cfg="$HOME/.config/inir/config.json"
+    jq --slurpfile c "$cfg" '
+        .config.appearance.palette.type = ($c[0].appearance.palette.type // "auto")
+        | .config.iris.appearance.look = ($c[0].iris.appearance.look // "apple")
+        | .config.iris.appearance.materialForApps = ($c[0].iris.appearance.materialForApps | if . == null then true else . end)
+    ' "$dir/look.json" > "$dir/look.json.tmp" && mv "$dir/look.json.tmp" "$dir/look.json"
     # Terminal and Neovim: what's active now (first save: kitty.conf's defaults).
     if [[ -f "$KITTY_OUT" ]]; then cp "$KITTY_OUT" "$dir/kitty.conf"
     else printf '# kitty look for "%s" (overrides kitty.conf)\nbackground_opacity 0.85\n' "$name" > "$dir/kitty.conf"; fi

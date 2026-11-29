@@ -145,7 +145,7 @@
         "palette": {
             "accentColor": "",
             "harmony": "accent",
-            "type": "auto"
+            "type": "scheme-monochrome"
         },
         "recentThemes": [],
         "shellScale": 1,
@@ -364,6 +364,47 @@
             "dynamicDim": 5,
             "enableAnimatedBlur": false,
             "enableBlur": false,
+            "glyphs": {
+                "back": "#020205",
+                "c1": "#3a1c8f",
+                "c2": "#ff5fd2",
+                "c3": "#fff3b0",
+                "camera": false,
+                "cell": 5,
+                "charset": "signal",
+                "contrast": 115,
+                "curve": 0,
+                "custom": " .oO0@#",
+                "cut": 16,
+                "drift": 0,
+                "enable": false,
+                "fringe": 30,
+                "glitch": 0,
+                "glow": 60,
+                "grain": 30,
+                "hue": 0,
+                "intro": "type",
+                "invert": false,
+                "look": "signal",
+                "mirror": "off",
+                "motion": true,
+                "outline": true,
+                "palette": "source",
+                "paper": false,
+                "pulse": true,
+                "rain": 65,
+                "rainbow": 0,
+                "sat": 150,
+                "scan": 0,
+                "shimmer": 30,
+                "source": "wallpaper",
+                "speed": 50,
+                "strokes": 0,
+                "subject": "auto",
+                "sway": true,
+                "turn": true,
+                "word": ""
+            },
             "ripple": {
                 "charging": true,
                 "enable": false,
@@ -422,7 +463,7 @@
             "type": "random"
         },
         "videoPause": "covered",
-        "wallpaperPath": "/home/nico/Pictures/Wallpapers/6ae01238-4828-4202-9563-6bd67c98c39f.png",
+        "wallpaperPath": "/home/nico/Pictures/Wallpapers/lily.png",
         "wallpapersByMonitor": [],
         "widgets": {
             "adaptColorsToWallpaperPosition": true,
@@ -1503,6 +1544,7 @@
         "code": "0;P;d;1;0l;10;0o;2;1b;0"
     },
     "display": {
+        "limitedRange": [],
         "primaryMonitor": ""
     },
     "enabledPanels": [
@@ -1696,7 +1738,7 @@
                 "x": 0,
                 "y": 0
             },
-            "look": "apple",
+            "look": "nothing",
             "looks": {
                 "gel": {
                     "body": "accent",
@@ -1714,21 +1756,10 @@
                     "mono": true
                 }
             },
-            "materialForApps": true,
+            "materialForApps": false,
             "morph": "liquid",
             "motion": true,
             "motionDuration": 220,
-            "nothingOn": {
-                "dock": true,
-                "island": true,
-                "lock": true,
-                "notifications": true,
-                "orbit": true,
-                "osd": true,
-                "settings": true,
-                "spotlight": true,
-                "widgets": true
-            },
             "numbersFontFamily": "Roboto Flex",
             "places": {
                 "control": "",
@@ -2103,6 +2134,7 @@
         "bubbles": {
             "apps": [],
             "attach": true,
+            "autoHide": false,
             "cluster": true,
             "design": "glass",
             "edgeGap": 20,
@@ -2288,20 +2320,20 @@
             "opens": "card",
             "order": [],
             "reserve": false,
+            "revealOnEmpty": true,
             "right": {
                 "fx": 0.5,
                 "fy": 0.5,
                 "place": "island"
             },
             "scale": 108,
+            "screenList": [],
             "snap": true,
             "utility": {
                 "fx": 0.5,
                 "fy": 0.5,
                 "place": "island"
-            },
-            "autoHide": false,
-            "revealOnEmpty": true
+            }
         },
         "controlCenter": {
             "accent": "accent",
@@ -3476,6 +3508,7 @@
                     "showGameMode": true,
                     "showVolume": true
                 },
+                "hidden": [],
                 "launch": false,
                 "media": true,
                 "note": false,
@@ -3939,14 +3972,21 @@
         "animationDurationMs": 120,
         "backgroundOpacity": 1,
         "clickthroughOpacity": 0.8,
+        "clock": {
+            "date": true,
+            "face": "digital",
+            "seconds": false
+        },
         "darkenScreen": false,
         "floatingImage": {
-            "imageSource": "",
-            "scale": 0.5
+            "imageSource": ""
         },
         "gamePerformance": {
             "backgroundOpacity": -1,
             "transparentBackground": false
+        },
+        "network": {
+            "target": "cloudflare"
         },
         "openingZoomAnimation": false,
         "scrimAnimationDurationMs": 60,
