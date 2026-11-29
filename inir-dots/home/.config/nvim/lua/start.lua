@@ -11,7 +11,7 @@
 local M = {}
 
 -- Which picture to show: "coffee", "me" or "dog".
-M.picture = "coffee"
+M.picture = "me"
 
 M.pictures = {}
 
